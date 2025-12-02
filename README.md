@@ -1,6 +1,6 @@
 # Color Palette Generator — Project Guide (Small Build #11)
+<img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/259247a4-a6a5-4c54-aaa5-cb3854b8d4b5" />
 
-<img width="1024" height="1024" alt="Color_Palette_Generator" src="https://github.com/user-attachments/assets/9d60e590-2b30-4150-b4ae-677c6961fc2c" />
 
 A professional brand identity generator featuring dynamic color palettes, typography combinations, and comprehensive design guidelines. Built with vanilla JavaScript and advanced color theory algorithms for creating cohesive brand systems with customizable controls.
 
